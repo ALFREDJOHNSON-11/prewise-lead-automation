@@ -11,3 +11,6 @@ The final comparison showed a trade-off. Prompt v1 achieved 100% routing correct
 If I continued this project, I would expand the dataset with independently reviewed examples, test more languages and ambiguous messages, add stronger observability and retry controls, and run controlled tests with real channel integrations in a privacy-safe environment. I would also measure actual token usage and cost before making operational estimates.
 
 The most important takeaway is that AI should assist the workflow, while deterministic code, validation, audit logs, and human review remain responsible for important business and safety decisions.
+## AI Assistance Disclosure
+
+I used ChatGPT as a coding assistant to help plan the project, draft and debug parts of the implementation, prepare documentation and interpret evaluation results. I used Google's Gemini API within the application for structured lead qualification. I reviewed and tested the application, executed the automated tests and evaluation harness, and examined the resulting outputs. I take responsibility for the submitted implementation, its design decisions and its limitations.
