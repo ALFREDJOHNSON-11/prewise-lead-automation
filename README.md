@@ -57,7 +57,7 @@ See [`docs/architecture.md`](docs/architecture.md) for workflow details.
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_PUBLIC_GITHUB_REPOSITORY_URL>
+git clone <git clone https://github.com/ALFREDJOHNSON-11/prewise-lead-automation.git>
 cd prewise-lead-automation
 ```
 
