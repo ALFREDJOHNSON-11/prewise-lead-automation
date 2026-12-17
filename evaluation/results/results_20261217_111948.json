@@ -1,0 +1,346 @@
+{
+  "v1": {
+    "prompt_variant": "v1",
+    "model": "gemini-3.8-flash",
+    "total_cases": 3,
+    "overall_score_accuracy": 0.0,
+    "confusion_matrix_labels": [
+      "Hot",
+      "Warm",
+      "Cold"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "per_class_metrics": {
+      "Hot": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 3
+      },
+      "Warm": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Cold": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "hot_lead_recall": 0.0,
+    "field_extraction": {
+      "need": {
+        "correct": 0,
+        "total": 3,
+        "accuracy": 0.0
+      },
+      "budget": {
+        "correct": 0,
+        "total": 3,
+        "accuracy": 0.0
+      },
+      "timeline": {
+        "correct": 0,
+        "total": 3,
+        "accuracy": 0.0
+      },
+      "decision_maker": {
+        "correct": 0,
+        "total": 3,
+        "accuracy": 0.0
+      },
+      "company": {
+        "correct": 0,
+        "total": 3,
+        "accuracy": 0.0
+      },
+      "location": {
+        "correct": 0,
+        "total": 3,
+        "accuracy": 0.0
+      }
+    },
+    "overall_field_extraction_accuracy": 0.0,
+    "routing_correctness": 0.0,
+    "duplicate_handling_correctness": 1.0,
+    "idempotency_replay_correctness": 1.0,
+    "latency_seconds": {
+      "mean": 116.392,
+      "median": 123.939,
+      "p95": 133.92
+    },
+    "api_calls": 0,
+    "api_failures": 3,
+    "estimated_total_api_cost_usd": null,
+    "estimated_cost_per_dataset_case_usd": null,
+    "cost_note": "Not measured. Supply --cost-per-api-call-usd after checking the applicable Google AI Studio price or actual usage.",
+    "misclassified_cases": [
+      {
+        "id": "hot-01",
+        "category": "clearly_hot",
+        "expected": "Hot",
+        "predicted": "Cold",
+        "reason": "Business need is unclear (0). Budget not specified (0). Timeline not provided. (+0). Decision-making authority unknown (0). Contact information available (+10)."
+      },
+      {
+        "id": "hot-02",
+        "category": "clearly_hot",
+        "expected": "Hot",
+        "predicted": "Cold",
+        "reason": "Business need is unclear (0). Budget not specified (0). Timeline not provided. (+0). Decision-making authority unknown (0). Contact information available (+10)."
+      },
+      {
+        "id": "hot-03",
+        "category": "clearly_hot",
+        "expected": "Hot",
+        "predicted": "Cold",
+        "reason": "Business need is unclear (0). Budget not specified (0). Timeline not provided. (+0). Decision-making authority unknown (0). Contact information available (+10)."
+      }
+    ],
+    "routing_failures": [
+      {
+        "id": "hot-01",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Cold",
+        "score_value": 10,
+        "score_reason": "Business need is unclear (0). Budget not specified (0). Timeline not provided. (+0). Decision-making authority unknown (0). Contact information available (+10).",
+        "score_confidence": 0.0,
+        "expected_action": "consultation_booking",
+        "predicted_action": "human_review",
+        "routing_correct": false,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "confidence": 0.0,
+          "need_evidence": null,
+          "budget_evidence": null,
+          "timeline_evidence": null,
+          "decision_maker_evidence": null,
+          "company_evidence": null,
+          "location_evidence": null,
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": true,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": "AI qualification failed after one retry: APITimeoutError",
+        "latency_seconds": 123.939
+      },
+      {
+        "id": "hot-02",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Cold",
+        "score_value": 10,
+        "score_reason": "Business need is unclear (0). Budget not specified (0). Timeline not provided. (+0). Decision-making authority unknown (0). Contact information available (+10).",
+        "score_confidence": 0.0,
+        "expected_action": "consultation_booking",
+        "predicted_action": "human_review",
+        "routing_correct": false,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "confidence": 0.0,
+          "need_evidence": null,
+          "budget_evidence": null,
+          "timeline_evidence": null,
+          "decision_maker_evidence": null,
+          "company_evidence": null,
+          "location_evidence": null,
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": true,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": "AI qualification failed after one retry: APITimeoutError",
+        "latency_seconds": 133.92
+      },
+      {
+        "id": "hot-03",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Cold",
+        "score_value": 10,
+        "score_reason": "Business need is unclear (0). Budget not specified (0). Timeline not provided. (+0). Decision-making authority unknown (0). Contact information available (+10).",
+        "score_confidence": 0.0,
+        "expected_action": "consultation_booking",
+        "predicted_action": "human_review",
+        "routing_correct": false,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "confidence": 0.0,
+          "need_evidence": null,
+          "budget_evidence": null,
+          "timeline_evidence": null,
+          "decision_maker_evidence": null,
+          "company_evidence": null,
+          "location_evidence": null,
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": true,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": "AI qualification failed after one retry: APITimeoutError",
+        "latency_seconds": 91.316
+      }
+    ],
+    "results": [
+      {
+        "id": "hot-01",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Cold",
+        "score_value": 10,
+        "score_reason": "Business need is unclear (0). Budget not specified (0). Timeline not provided. (+0). Decision-making authority unknown (0). Contact information available (+10).",
+        "score_confidence": 0.0,
+        "expected_action": "consultation_booking",
+        "predicted_action": "human_review",
+        "routing_correct": false,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "confidence": 0.0,
+          "need_evidence": null,
+          "budget_evidence": null,
+          "timeline_evidence": null,
+          "decision_maker_evidence": null,
+          "company_evidence": null,
+          "location_evidence": null,
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": true,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": "AI qualification failed after one retry: APITimeoutError",
+        "latency_seconds": 123.939
+      },
+      {
+        "id": "hot-02",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Cold",
+        "score_value": 10,
+        "score_reason": "Business need is unclear (0). Budget not specified (0). Timeline not provided. (+0). Decision-making authority unknown (0). Contact information available (+10).",
+        "score_confidence": 0.0,
+        "expected_action": "consultation_booking",
+        "predicted_action": "human_review",
+        "routing_correct": false,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "confidence": 0.0,
+          "need_evidence": null,
+          "budget_evidence": null,
+          "timeline_evidence": null,
+          "decision_maker_evidence": null,
+          "company_evidence": null,
+          "location_evidence": null,
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": true,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": "AI qualification failed after one retry: APITimeoutError",
+        "latency_seconds": 133.92
+      },
+      {
+        "id": "hot-03",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Cold",
+        "score_value": 10,
+        "score_reason": "Business need is unclear (0). Budget not specified (0). Timeline not provided. (+0). Decision-making authority unknown (0). Contact information available (+10).",
+        "score_confidence": 0.0,
+        "expected_action": "consultation_booking",
+        "predicted_action": "human_review",
+        "routing_correct": false,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": null,
+          "budget": null,
+          "timeline": null,
+          "decision_maker": null,
+          "company": null,
+          "location": null,
+          "confidence": 0.0,
+          "need_evidence": null,
+          "budget_evidence": null,
+          "timeline_evidence": null,
+          "decision_maker_evidence": null,
+          "company_evidence": null,
+          "location_evidence": null,
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": true,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": "AI qualification failed after one retry: APITimeoutError",
+        "latency_seconds": 91.316
+      }
+    ]
+  }
+}

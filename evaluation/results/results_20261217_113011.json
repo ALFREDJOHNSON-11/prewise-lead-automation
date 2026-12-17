@@ -1,0 +1,286 @@
+{
+  "v1": {
+    "prompt_variant": "v1",
+    "model": "gemini-3.5-flash-lite",
+    "total_cases": 5,
+    "overall_score_accuracy": 1.0,
+    "confusion_matrix_labels": [
+      "Hot",
+      "Warm",
+      "Cold"
+    ],
+    "confusion_matrix": [
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "per_class_metrics": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      "Warm": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Cold": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "hot_lead_recall": 1.0,
+    "field_extraction": {
+      "need": {
+        "correct": 5,
+        "total": 5,
+        "accuracy": 1.0
+      },
+      "budget": {
+        "correct": 5,
+        "total": 5,
+        "accuracy": 1.0
+      },
+      "timeline": {
+        "correct": 5,
+        "total": 5,
+        "accuracy": 1.0
+      },
+      "decision_maker": {
+        "correct": 5,
+        "total": 5,
+        "accuracy": 1.0
+      },
+      "company": {
+        "correct": 5,
+        "total": 5,
+        "accuracy": 1.0
+      },
+      "location": {
+        "correct": 5,
+        "total": 5,
+        "accuracy": 1.0
+      }
+    },
+    "overall_field_extraction_accuracy": 1.0,
+    "routing_correctness": 1.0,
+    "duplicate_handling_correctness": 1.0,
+    "idempotency_replay_correctness": 1.0,
+    "latency_seconds": {
+      "mean": 7.586,
+      "median": 1.548,
+      "p95": 32.163
+    },
+    "api_calls": 5,
+    "api_failures": 0,
+    "estimated_total_api_cost_usd": null,
+    "estimated_cost_per_dataset_case_usd": null,
+    "cost_note": "Not measured. Supply --cost-per-api-call-usd after checking the applicable Google AI Studio price or actual usage.",
+    "misclassified_cases": [],
+    "routing_failures": [],
+    "results": [
+      {
+        "id": "hot-01",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Hot",
+        "score_value": 100,
+        "score_reason": "Specific business need identified (+25). Customer stated a budget (+20). Project expected within 14 days. (+20). Purchasing authority confirmed (+15). Contact information available (+10). Company identified (+5). Location identified (+5).",
+        "score_confidence": 0.9,
+        "expected_action": "consultation_booking",
+        "predicted_action": "consultation_booking",
+        "routing_correct": true,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": "professional website",
+          "budget": "80000 INR",
+          "timeline": "within two weeks",
+          "decision_maker": true,
+          "company": "BrightPath Consulting",
+          "location": "Mumbai",
+          "confidence": 1.0,
+          "need_evidence": "I need a professional website",
+          "budget_evidence": "My budget is 80000 INR",
+          "timeline_evidence": "we need it within two weeks",
+          "decision_maker_evidence": "I am the final decision-maker",
+          "company_evidence": "BrightPath Consulting",
+          "location_evidence": "Mumbai",
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": false,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": null,
+        "latency_seconds": 1.581
+      },
+      {
+        "id": "hot-02",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Hot",
+        "score_value": 100,
+        "score_reason": "Specific business need identified (+25). Customer stated a budget (+20). Project expected within 14 days. (+20). Purchasing authority confirmed (+15). Contact information available (+10). Company identified (+5). Location identified (+5).",
+        "score_confidence": 0.9,
+        "expected_action": "consultation_booking",
+        "predicted_action": "consultation_booking",
+        "routing_correct": true,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": "e-commerce platform",
+          "budget": "200000 INR",
+          "timeline": "within ten days",
+          "decision_maker": true,
+          "company": "Northstar Retail",
+          "location": "Delhi",
+          "confidence": 1.0,
+          "need_evidence": "We need an e-commerce platform",
+          "budget_evidence": "Budget is 200000 INR",
+          "timeline_evidence": "launch within ten days",
+          "decision_maker_evidence": "I have final approval for this purchase",
+          "company_evidence": "Northstar Retail",
+          "location_evidence": "Delhi",
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": false,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": null,
+        "latency_seconds": 1.548
+      },
+      {
+        "id": "hot-03",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Hot",
+        "score_value": 100,
+        "score_reason": "Specific business need identified (+25). Customer stated a budget (+20). Project expected within 14 days. (+20). Purchasing authority confirmed (+15). Contact information available (+10). Company identified (+5). Location identified (+5).",
+        "score_confidence": 0.9,
+        "expected_action": "consultation_booking",
+        "predicted_action": "consultation_booking",
+        "routing_correct": true,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": "cloud migration services",
+          "budget": "150000 INR",
+          "timeline": "within two weeks",
+          "decision_maker": true,
+          "company": "Cedar Technologies",
+          "location": "Pune",
+          "confidence": 1.0,
+          "need_evidence": "needs cloud migration services",
+          "budget_evidence": "budget of 150000 INR",
+          "timeline_evidence": "start within two weeks",
+          "decision_maker_evidence": "I can approve this project",
+          "company_evidence": "Cedar Technologies",
+          "location_evidence": "Cedar Technologies is located in Pune",
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": false,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": null,
+        "latency_seconds": 1.144
+      },
+      {
+        "id": "hot-04",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Hot",
+        "score_value": 96,
+        "score_reason": "Specific business need identified (+25). Customer stated a budget (+20). Project expected within 30 days. (+16). Purchasing authority confirmed (+15). Contact information available (+10). Company identified (+5). Location identified (+5).",
+        "score_confidence": 0.9,
+        "expected_action": "consultation_booking",
+        "predicted_action": "consultation_booking",
+        "routing_correct": true,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": "mobile application",
+          "budget": "300000 INR",
+          "timeline": "within one month",
+          "decision_maker": true,
+          "company": "Orion Fitness",
+          "location": "Hyderabad",
+          "confidence": 1.0,
+          "need_evidence": "I need a mobile application for Orion Fitness.",
+          "budget_evidence": "Budget is 300000 INR.",
+          "timeline_evidence": "We need the first release within one month.",
+          "decision_maker_evidence": "I am the final decision-maker.",
+          "company_evidence": "Orion Fitness",
+          "location_evidence": "Hyderabad",
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": false,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": null,
+        "latency_seconds": 1.492
+      },
+      {
+        "id": "hot-05",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Hot",
+        "score_value": 100,
+        "score_reason": "Specific business need identified (+25). Customer stated a budget (+20). Urgent timeline. (+20). Purchasing authority confirmed (+15). Contact information available (+10). Company identified (+5). Location identified (+5).",
+        "score_confidence": 0.9,
+        "expected_action": "consultation_booking",
+        "predicted_action": "consultation_booking",
+        "routing_correct": true,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": "data analytics dashboard",
+          "budget": "120000 INR",
+          "timeline": "urgently",
+          "decision_maker": true,
+          "company": "Meridian Foods",
+          "location": "Bengaluru",
+          "confidence": 1.0,
+          "need_evidence": "Meridian Foods needs a data analytics dashboard urgently",
+          "budget_evidence": "Our budget is 120000 INR",
+          "timeline_evidence": "urgently",
+          "decision_maker_evidence": "I own the purchasing decision and can approve the project",
+          "company_evidence": "Meridian Foods",
+          "location_evidence": "Bengaluru",
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": false,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": null,
+        "latency_seconds": 32.163
+      }
+    ]
+  }
+}

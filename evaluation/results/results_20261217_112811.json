@@ -1,0 +1,138 @@
+{
+  "v1": {
+    "prompt_variant": "v1",
+    "model": "gemini-3.5-flash-lite",
+    "total_cases": 1,
+    "overall_score_accuracy": 1.0,
+    "confusion_matrix_labels": [
+      "Hot",
+      "Warm",
+      "Cold"
+    ],
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "per_class_metrics": {
+      "Hot": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "Warm": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Cold": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "hot_lead_recall": 1.0,
+    "field_extraction": {
+      "need": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1.0
+      },
+      "budget": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1.0
+      },
+      "timeline": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1.0
+      },
+      "decision_maker": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1.0
+      },
+      "company": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1.0
+      },
+      "location": {
+        "correct": 1,
+        "total": 1,
+        "accuracy": 1.0
+      }
+    },
+    "overall_field_extraction_accuracy": 1.0,
+    "routing_correctness": 1.0,
+    "duplicate_handling_correctness": 1.0,
+    "idempotency_replay_correctness": 1.0,
+    "latency_seconds": {
+      "mean": 32.471,
+      "median": 32.471,
+      "p95": 32.471
+    },
+    "api_calls": 1,
+    "api_failures": 0,
+    "estimated_total_api_cost_usd": null,
+    "estimated_cost_per_dataset_case_usd": null,
+    "cost_note": "Not measured. Supply --cost-per-api-call-usd after checking the applicable Google AI Studio price or actual usage.",
+    "misclassified_cases": [],
+    "routing_failures": [],
+    "results": [
+      {
+        "id": "hot-01",
+        "category": "clearly_hot",
+        "expected_score": "Hot",
+        "predicted_score": "Hot",
+        "score_value": 100,
+        "score_reason": "Specific business need identified (+25). Customer stated a budget (+20). Project expected within 14 days. (+20). Purchasing authority confirmed (+15). Contact information available (+10). Company identified (+5). Location identified (+5).",
+        "score_confidence": 0.9,
+        "expected_action": "consultation_booking",
+        "predicted_action": "consultation_booking",
+        "routing_correct": true,
+        "expected_duplicate": false,
+        "database_created_new_record": true,
+        "duplicate_handling_correct": true,
+        "idempotency_replay_correct": true,
+        "qualification": {
+          "need": "professional website",
+          "budget": "80000 INR",
+          "timeline": "within two weeks",
+          "decision_maker": true,
+          "company": "BrightPath Consulting",
+          "location": "Mumbai",
+          "confidence": 1.0,
+          "need_evidence": "I need a professional website",
+          "budget_evidence": "My budget is 80000 INR",
+          "timeline_evidence": "we need it within two weeks",
+          "decision_maker_evidence": "I am the final decision-maker",
+          "company_evidence": "BrightPath Consulting",
+          "location_evidence": "Mumbai",
+          "missing_critical_fields": [],
+          "clarification_questions": [],
+          "requires_human_review": false,
+          "prompt_injection_detected": false
+        },
+        "qualification_error": null,
+        "latency_seconds": 32.471
+      }
+    ]
+  }
+}
